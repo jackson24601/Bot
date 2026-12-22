@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /content/
+
+Sitemap: https://debate-coach.apps.grok.bot/sitemap.xml
