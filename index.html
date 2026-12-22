@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Adam John Walsh · Debate Coach · Dallas</title>
+    <meta
+      name="description"
+      content="Adam John Walsh is a successful debate coach based in Dallas, Texas — training students in argument, clarity, and presence."
+    />
+    <meta property="og:title" content="Adam John Walsh · Debate Coach" />
+    <meta
+      property="og:description"
+      content="Dallas debate coach focused on argument, clarity, and presence."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/hero.jpg" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="wordmark" href="#top">Adam John Walsh</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#coaching">Coaching</a>
+          <a href="#contact" class="nav__cta">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-label="Introduction">
+        <div class="hero__media" aria-hidden="true">
+          <img
+            class="hero__image"
+            src="./assets/hero.jpg"
+            alt=""
+            width="2000"
+            height="1333"
+            fetchpriority="high"
+          />
+          <div class="hero__veil"></div>
+        </div>
+        <div class="hero__content">
+          <p class="hero__brand reveal">Adam John Walsh</p>
+          <h1 class="hero__headline reveal reveal--delay-1">
+            Debate coach in Dallas, Texas.
+          </h1>
+          <p class="hero__lede reveal reveal--delay-2">
+            Training students to argue with clarity, composure, and conviction.
+          </p>
+          <div class="hero__actions reveal reveal--delay-3">
+            <a class="button button--primary" href="#contact">Get in touch</a>
+            <a class="button button--ghost" href="#about">About Adam</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section__grid">
+          <div class="about__copy">
+            <p class="eyebrow">About</p>
+            <h2>A coach built for the room where arguments are won.</h2>
+            <p>
+              Adam John Walsh is a successful debate coach based in Dallas,
+              Texas. He works with students who want more than talking points —
+              they want presence, structure, and the confidence to hold a room.
+            </p>
+            <p>
+              From classroom drills to tournament floors, his coaching centers
+              on clear thinking under pressure and the craft of persuasive
+              speech.
+            </p>
+            <dl class="facts">
+              <div>
+                <dt>Based in</dt>
+                <dd>Dallas, Texas</dd>
+              </div>
+              <div>
+                <dt>Born</dt>
+                <dd>April 4, 1982</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Competitive debate coaching</dd>
+              </div>
+            </dl>
+          </div>
+          <figure class="about__figure">
+            <img
+              src="./assets/about.jpg"
+              alt="Hands mapping arguments and notes across a shared workspace"
+              width="1400"
+              height="934"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section coaching" id="coaching">
+        <div class="coaching__panel">
+          <p class="eyebrow">Coaching</p>
+          <h2>What students take into every round.</h2>
+          <p class="coaching__lede">
+            Practical preparation for competitive debate — argument construction,
+            rebuttal discipline, and delivery that lands.
+          </p>
+          <ul class="coaching__list">
+            <li>
+              <strong>Case architecture</strong>
+              <span>Claims, warrants, and impacts that stay coherent under fire.</span>
+            </li>
+            <li>
+              <strong>Cross-examination</strong>
+              <span>Questions that reveal weakness without losing composure.</span>
+            </li>
+            <li>
+              <strong>Delivery &amp; presence</strong>
+              <span>Voice, pacing, and eye contact that make judges lean in.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact__layout">
+          <div class="contact__inner">
+            <p class="eyebrow">Contact</p>
+            <h2>Ready to talk debate?</h2>
+            <p>
+              Reach out to discuss coaching, team development, or speaking
+              opportunities in the Dallas area.
+            </p>
+          </div>
+          <form class="contact__form" id="contact-form" novalidate>
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button class="button button--primary" type="submit">Send message</button>
+            <p class="contact__status" id="contact-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Adam John Walsh. Dallas, Texas.</p>
+    </footer>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>
