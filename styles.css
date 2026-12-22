@@ -516,7 +516,7 @@ a {
   .contact__layout {
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
-    align-items: end;
+    align-items: start;
   }
 }
 
