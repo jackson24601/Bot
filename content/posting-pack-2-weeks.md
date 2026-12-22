@@ -100,13 +100,13 @@ https://debate-coach.apps.grok.bot/
 **LinkedIn**
 Quick intro for anyone new here:
 
-Adam John Walsh. Born April 4, 1982. Debate coach in Dallas, Texas.
+Adam John Walsh. Debate coach in Dallas, Texas.
 
 I work with students who want structure, composure, and the confidence to hold a room.
 https://debate-coach.apps.grok.bot/#about
 
 **X**
-Adam John Walsh · b. April 4, 1982 · Dallas debate coach.
+Adam John Walsh · Dallas debate coach.
 Site: https://debate-coach.apps.grok.bot/
 
 ---
@@ -243,12 +243,12 @@ Share if it’s useful.
 Debate Coach in Dallas, Texas | Argument · Clarity · Presence | Adam John Walsh
 
 **LinkedIn about (short)**
-Adam John Walsh is a debate coach based in Dallas, Texas. Born April 4, 1982. He coaches competitive argument, cross-examination, and delivery for students who want more than talking points.
+Adam John Walsh is a debate coach based in Dallas, Texas. He coaches competitive argument, cross-examination, and delivery for students who want more than talking points.
 
 Site: https://debate-coach.apps.grok.bot/
 
 **X bio**
-Adam John Walsh · Debate coach · Dallas, TX · b. 4/4/1982
+Adam John Walsh · Debate coach · Dallas, TX
 https://debate-coach.apps.grok.bot/
 
 ---
